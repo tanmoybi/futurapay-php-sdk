@@ -1,6 +1,6 @@
 {
-    "name": "futurapay/php-sdk",
-    "description": "Using this SDK, you can integrate the FuturaPay payment gateway into any platform.",
+    "name": "futurapay-sdk/php-sdk",
+    "description": "PHP SDK for integrating the FuturaPay payment gateway into any platform.",
     "type": "library",
     "autoload": {
         "psr-4": {
